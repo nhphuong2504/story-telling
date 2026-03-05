@@ -1,0 +1,7 @@
+pandas>=3.0
+numpy>=2.4
+matplotlib>=3.10
+seaborn>=0.13
+scipy>=1.17
+jupyter>=1.1
+python-pptx>=1.0
